@@ -4,5 +4,5 @@ For FDTD, install the K-Wave package first. It will ask to restart the session. 
 
 # Fluid-Fluid Interfacial Simulation
 
-* **Simulation 1 (Refraction Study):** [![Open In Colab](https://google.com)](https://google.com)
-* **Simulation 2:** [![Open In Colab](https://google.com)](https://google.com)
+* **Simulation 1 (FDTD):** [![Open In Colab](https://google.com)](https://google.com)
+* **Simulation 2: (RT):** [![Open In Colab](https://google.com)](https://google.com)
