@@ -4,5 +4,5 @@ For FDTD, install the K-Wave package first. It will ask to restart the session. 
 
 # Fluid-Fluid Interfacial Simulation
 
-* **Simulation 1 (FDTD):** [![Open In Colab](https://google.com)](https://google.com)
-* **Simulation 2: (RT):** [![Open In Colab](https://google.com)](https://google.com)
+* **FDTD:** [![Open In Colab](https://colab.research.google.com/github/cullenyee/fluidfluid-interfacial-simulation/blob/main/FDTD_sim.ipynb)](https://colab.research.google.com/github/cullenyee/fluidfluid-interfacial-simulation/blob/main/FDTD_sim.ipynb)
+* **RT (Ray Tracing):** [![Open In Colab](https://colab.research.google.com/github/cullenyee/fluidfluid-interfacial-simulation/blob/main/RT_sim.ipynb)](https://colab.research.google.com/github/cullenyee/fluidfluid-interfacial-simulation/blob/main/RT_sim.ipynb)
